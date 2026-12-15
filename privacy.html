@@ -1,21 +1,109 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Typing Studio privacy policy."><title>Privacy Policy — Typing Studio</title><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="styles.css"></head>
-<body><header class="site-header"><a class="brand" href="index.html"><img src="assets/logo.svg" width="34" height="34" alt=""><span>Typing Studio</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a href="product.html">Product</a><a href="support.html">Support</a></nav></header>
-<main class="wrap page legal"><p class="eyebrow">LEGAL</p><h1>Privacy Policy</h1><p class="updated">Last updated: [INSERT PUBLICATION DATE]</p>
-<div class="notice"><strong>Publication checklist:</strong> This is a draft framework, not a verified final policy. Complete every bracketed item and confirm the app’s actual data flows before publishing. Remove this notice only after review.</div>
-<h2>1. Who operates Typing Studio</h2><p>Typing Studio is operated by [INSERT THE LEGAL NAME OR BUSINESS NAME AND CONTACT ADDRESS]. Privacy questions can be sent to <a href="mailto:typingstudio.support@gmail.com">typingstudio.support@gmail.com</a>.</p>
-<h2>2. Information the app handles</h2><p>Describe only information the released app actually processes. Confirm whether the app handles: account name, email address, country, profile image, typing-session results, lesson progress, preferences, diagnostics, crash reports, and support messages. For each item, explain whether it is stored on the device, transmitted to a service, or both.</p>
-<p><strong>Required completion:</strong> [LIST THE EXACT DATA CATEGORIES, PURPOSES, AND WHETHER EACH IS REQUIRED OR OPTIONAL.]</p>
-<h2>3. Local storage and cloud services</h2><p>Confirm whether practice records and settings are stored locally on the user’s device. If account sign-in or cloud synchronization is enabled, identify the service providers, the data synchronized, storage regions (if known), and how users can use the app without an account.</p>
-<p><strong>Required completion:</strong> [CONFIRM SQLITE, SUPABASE, AUTHENTICATION, STORAGE, AND SYNC BEHAVIOUR AGAINST THE RELEASE BUILD. DO NOT LEAVE UNVERIFIED PROVIDERS OR FEATURES IN THIS POLICY.]</p>
-<h2>4. Why information is used</h2><p>Explain the actual purposes, such as providing app features, saving progress, synchronizing across devices, account support, security, or troubleshooting. Remove any purpose that does not apply.</p>
-<h2>5. Sharing and service providers</h2><p>List each third-party provider that receives personal information, what it receives, why it receives it, and link to its privacy policy. Do not state that information is never shared unless this has been verified.</p>
-<p><strong>Required completion:</strong> [LIST ALL PROVIDERS, INCLUDING AUTHENTICATION, CLOUD DATABASE, FILE STORAGE, ANALYTICS, CRASH REPORTING, AND PAYMENT PROVIDERS IF USED.]</p>
-<h2>6. Retention and deletion</h2><p>State how long each category of information is retained, how a user can request account and cloud-data deletion, what happens to local data, and whether backups or legal obligations affect deletion timing.</p>
-<p><strong>Required completion:</strong> [INSERT VERIFIED RETENTION PERIODS AND A WORKING DELETION PROCESS.]</p>
-<h2>7. Security</h2><p>Describe security measures accurately and proportionately. Do not promise that any system is completely secure. Include how credentials and authentication tokens are handled only after verifying the implementation.</p>
-<h2>8. Children</h2><p>[STATE THE INTENDED AGE GROUP AND WHETHER THE SERVICE IS DIRECTED TO CHILDREN. Add the applicable process for parental consent and data requests if relevant.]</p>
-<h2>9. Your choices and rights</h2><p>Explain the privacy rights available in the countries where the app is offered and how users can exercise them. Provide a contact route and expected response process.</p>
-<h2>10. Changes to this policy</h2><p>Explain how material policy changes will be announced and update the date above whenever this policy changes.</p>
-<h2>11. Contact</h2><p>Email: <a href="mailto:typingstudio.support@gmail.com">typingstudio.support@gmail.com</a><br>Data controller: [INSERT LEGAL NAME AND POSTAL ADDRESS]</p>
-</main><footer class="footer"><div class="wrap footer-inner"><a class="brand" href="index.html"><img src="assets/logo.svg" width="28" height="28" alt=""><span>Typing Studio</span></a><div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div><span class="copyright">© <span id="year"></span> Typing Studio</span></div></footer><script src="script.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Privacy Policy for Typing Studio desktop typing software, including local storage, optional accounts, cloud synchronization, rankings and certificates.">
+  <meta name="theme-color" content="#eaf6ff">
+  <title>Privacy Policy — Typing Studio</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/typing-studio-icon.png" width="46" height="46" alt="Typing Studio icon"><span>Typing Studio<small>PROFESSIONAL TYPING</small></span></a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav"><a href="index.html">Home</a><a href="product.html">Product</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav>
+</header>
+<main class="wrap page legal">
+  <p class="eyebrow">LEGAL &amp; PRIVACY</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective date: December 15, 2026 · Product version reviewed: 3.2.2</p>
+  <p>This policy explains how Typing Studio handles information when you use the Windows desktop application and its optional online features. It is written against the supplied Typing Studio 3.2.2 source project. Some online features depend on a separately configured Supabase project and may not be available in every build or region.</p>
+
+  <h2>1. Who is responsible</h2>
+  <p>Typing Studio is the product and publisher name identified in the supplied application project. The project identifies <a href="mailto:typingstudio.support@gmail.com">typingstudio.support@gmail.com</a> as its support contact. The source materials supplied for this review do not identify a registered company name, postal address, or a selected governing jurisdiction. If a legal entity is established for publication, this section should be updated to show its full legal name and contact address.</p>
+
+  <h2>2. The app can be used locally</h2>
+  <p>Typing Studio is designed to work local-first. You can use its core typing and learning features without signing in, and the application is designed to continue working when the network or online service is unavailable.</p>
+  <ul>
+    <li>In the Electron desktop application, local profiles, typing history, settings and lesson progress are stored in the application's local SQLite database.</li>
+    <li>Custom text and user-added fonts or sounds are kept locally by the application; they are not part of the documented cloud-sync payload.</li>
+    <li>Local statistics, achievements and practice history can be used by the app without an online account.</li>
+    <li>The application also uses local browser storage for synchronization metadata, a retry queue and a validated cache of downloaded course/practice content. This is separate from the authoritative SQLite profile and history storage.</li>
+  </ul>
+  <p>Unregistered guest use does not, by itself, send your local practice history to Typing Studio. If you later sign in and use synchronization, the data categories described below may be uploaded.</p>
+
+  <h2>3. Information handled when you create or use an account</h2>
+  <p>Creating an account is optional. When you register or sign in, the app and its authentication provider may process:</p>
+  <ul>
+    <li><strong>Account and profile information:</strong> email address, full name, username, country code, account identifier, account timestamps and email-verification state.</li>
+    <li><strong>Password and authentication data:</strong> the password is submitted to Supabase Authentication for account authentication. Typing Studio does not store the password in its application profile tables. Supabase Auth manages password credentials. The app keeps access tokens in the Electron main process and persists a refresh token through the operating system's secure storage when that storage is available.</li>
+    <li><strong>Google sign-in:</strong> if you choose Google authentication or account linking, Google and Supabase process the authentication flow. Typing Studio receives account identity information needed to establish the session, such as your email and basic profile information. Account linking is an explicit flow; accounts are not automatically merged merely because email addresses match.</li>
+    <li><strong>Profile picture:</strong> if you upload an avatar, the image is resized by the app and uploaded to a private Supabase Storage bucket. The documented bucket accepts JPEG, PNG and WebP images up to 2 MiB. The cloud profile stores an owner-scoped object reference, not a Base64 image. The app requests a temporary signed URL to display it.</li>
+    <li><strong>Synchronized typing results:</strong> result identifiers, origin, language, practice mode, content reference/version where applicable, WPM, accuracy, errors, character counts, duration, combo and result timestamps.</li>
+    <li><strong>Lesson progress:</strong> lesson key, language, progress percentage, completion state, best accuracy where available, version and update timestamp.</li>
+    <li><strong>Cloud settings:</strong> only the approved subset of settings selected by the sync service is synchronized. Device-specific settings and user-created content are not assumed to sync.</li>
+    <li><strong>Ranked test information:</strong> a signed-in ranked attempt uses a server-issued session and published test content. The server stores the test category, language, duration, content/scoring version, submitted aggregate metrics and verification outcome.</li>
+    <li><strong>Certificates:</strong> if a certificate is issued, the service stores the certificate identifier, display name, language, test category, duration, verified speed and accuracy, issue date, issuer and status.</li>
+  </ul>
+
+  <h2>4. Typing input and practice content</h2>
+  <p>Typing Studio processes what you type locally to calculate session results and provide feedback. The ranked-test design documents state that raw keystrokes are deliberately not collected for the public ranking protocol; the server receives aggregate result information and verifies the submitted attempt using its session rules. This statement does not mean that every possible third-party keyboard, operating-system, or network component is controlled by Typing Studio.</p>
+  <p>Text you create or import for personal practice is treated as local user content by the documented content architecture. Published lesson and practice content may be downloaded from the service and cached locally. Downloaded content is validated as data; it is not executed as application code.</p>
+
+  <h2>5. What other people can see</h2>
+  <p>Ordinary local practice results are not automatically placed on a public leaderboard. If you take an eligible online ranked test, the public ranking service can return these fields to other users: rank, public username, country code, ranking category, verified net WPM, accuracy, completion time and total result count. Email addresses, authentication data, full name and private profile fields are excluded from that public ranking response.</p>
+  <p>A certificate verification page or QR link is designed to show certificate details needed for verification. Depending on the certificate record, these can include the certificate ID or public code, display name, language, test category, verified net WPM, verified accuracy, duration, issue date, issuer and certificate status. Anyone who has the public verification link or QR code may be able to view the information displayed there. Do not use a sensitive personal name as your public display name.</p>
+
+  <h2>6. Why information is used</h2>
+  <ul>
+    <li>To create and authenticate accounts, restore sessions and manage profiles.</li>
+    <li>To synchronize eligible results, settings and lesson progress across devices.</li>
+    <li>To provide published lessons and practice content, rankings and certificate verification.</li>
+    <li>To protect accounts and services, enforce access controls, limit abuse and investigate suspicious ranked attempts.</li>
+    <li>To respond to support requests and maintain the application and its online services.</li>
+  </ul>
+  <p>The reviewed project source does not include an advertising SDK or a third-party analytics/telemetry SDK for tracking users. The app's own statistics and administrator reporting features are product functionality, not a statement that third-party tracking is performed. Typing Studio does not sell personal information and does not display in-app advertising in the reviewed source.</p>
+
+  <h2>7. Service providers and network information</h2>
+  <ul>
+    <li><strong>Supabase:</strong> provides the configured authentication, database, private file storage and server functions used by optional online features. Supabase processes information on its infrastructure under its own terms and privacy documentation.</li>
+    <li><strong>Google:</strong> participates only when you choose Google sign-in or linking. Google's processing is governed by Google's own privacy terms.</li>
+    <li><strong>Microsoft:</strong> if you obtain the app through Microsoft Store, Microsoft handles Store account, purchase, distribution and licensing processes under Microsoft's own terms and privacy policy.</li>
+    <li><strong>GitHub Pages:</strong> if this product website is hosted through GitHub Pages, GitHub may process ordinary connection and server-log information under GitHub's policies.</li>
+  </ul>
+  <p>When your device connects to an online provider, that provider can receive ordinary connection information such as your IP address, request time and technical request metadata. Typing Studio does not control the providers' independent retention practices. We may disclose information where required by applicable law or valid legal process.</p>
+
+  <h2>8. Storage location, security and access controls</h2>
+  <p>Local app data is stored on your device. Account and synchronized data are processed by the Supabase project configured for the release. The supplied source does not specify a production Supabase project, hosting region or final data-residency location; those details must be confirmed from the deployed project before release.</p>
+  <p>The reviewed architecture uses HTTPS for online requests, owner-scoped database access controls (Row Level Security), a narrow Electron preload/IPC boundary, and keeps privileged service-role credentials out of the desktop client. Refresh tokens are stored using Electron safeStorage when the operating system supports it. Profile avatars are stored in a private bucket with per-owner folder policies and temporary signed display URLs. These controls reduce risk but cannot guarantee absolute security.</p>
+
+  <h2>9. Retention and deletion</h2>
+  <ul>
+    <li><strong>Local information:</strong> remains on your device until you remove it using the app's available data controls or remove the relevant application data from your device. Uninstall behavior can vary by Windows configuration.</li>
+    <li><strong>Account deletion:</strong> the app includes an authenticated delete-account action that calls the server-side <code>delete_my_account()</code> function. The documented database function deletes the authenticated Supabase user and relies on cascading deletion for application-owned rows linked to that account.</li>
+    <li><strong>Provider backups:</strong> deleting the account through the app does not let the desktop client control or guarantee immediate erasure from Supabase infrastructure backups, disaster-recovery copies, or records that a provider must retain. Those are subject to the provider's retention schedule and applicable law.</li>
+    <li><strong>Public certificates and records:</strong> account deletion is designed to cascade application-owned account records, but a public verification URL may stop working or return no record after deletion. Copies already viewed, downloaded or captured by other people cannot be recalled.</li>
+  </ul>
+  <p>Before deleting an account, consider exporting or otherwise preserving any information you want to keep. Local guest data and cloud account data are separate; deleting an online account is not a promise that every local profile or local file on every device will also be erased.</p>
+
+  <h2>10. Your choices and rights</h2>
+  <p>You may use guest/offline features without creating an account. If you have an account, the app provides controls for signing out, editing profile details, changing your password, requesting an email change, managing your avatar and deleting the account. You may also contact us to ask for access to, correction of or deletion of personal information. Rights and response deadlines depend on the laws that apply to you.</p>
+
+  <h2>11. Children</h2>
+  <p>The supplied project privacy documentation sets an intended minimum account age of 13. Accounts are not intended for children under 13, and we do not knowingly seek to collect account information from children under that age. If you believe a child under 13 has created an account, contact support so the matter can be reviewed. Offline use without an account does not require submitting account details.</p>
+
+  <h2>12. International processing</h2>
+  <p>Supabase, Google, Microsoft and GitHub may process information in countries other than the country where you live. The exact processing region depends on the services and project configuration selected for the release. By using optional online features, you understand that network transmission and provider processing may occur internationally, subject to applicable law.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>We may update this policy when the application, online services or legal requirements change. The effective date at the top identifies the current published version. Material changes should be communicated through the website, application or relevant Store listing.</p>
+
+  <h2>14. Contact</h2>
+  <p>For privacy questions or data requests, email <a href="mailto:typingstudio.support@gmail.com">typingstudio.support@gmail.com</a>. Please do not send passwords, one-time codes, refresh tokens or other authentication secrets.</p>
+
+  <div class="notice"><strong>Release-owner confirmation still required:</strong> the supplied project does not identify the production Supabase region, a registered legal entity or postal address, or the final legal jurisdiction. Confirm those operational details before treating this policy as legally final for every sales market.</div>
+  <p class="updated">This policy describes the reviewed Typing Studio 3.2.2 source project. The behavior of a released build may differ if its code, configuration or online services are changed.</p>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="index.html"><img src="assets/typing-studio-icon.png" alt=""><span>Typing Studio<small>PROFESSIONAL TYPING</small></span></a><div class="footer-links"><a href="product.html">Product</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div><span class="copyright">© <span id="year"></span> Typing Studio</span></div></footer>
+<script src="script.js"></script>
+</body></html>

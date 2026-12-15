@@ -1,35 +1,28 @@
-# بسته وب‌سایت Typing Studio
+# Typing Studio — Official Website Package
 
-این بسته یک وب‌سایت استاتیک مناسب GitHub Pages است. برای انتشار:
-1. فایل ZIP را استخراج کنید.
-2. تمام محتویات پوشه `typing-studio-website` (خود پوشه را نه) در ریشه مخزن GitHub قرار دهید.
-3. فایل `index.html` باید مستقیماً در ریشه مخزن باشد.
-4. در Settings → Pages، گزینه Deploy from a branch، شاخه `main` و پوشه `/(root)` را انتخاب کنید.
+Static, responsive website for GitHub Pages.
 
-## صفحات
-- `index.html`: صفحه اصلی
-- `product.html`: معرفی محصول
-- `support.html`: پشتیبانی
-- `privacy.html`: پیش‌نویس سیاست حریم خصوصی
-- `terms.html`: پیش‌نویس شرایط استفاده
+## Publish
+1. Extract this ZIP.
+2. Open the `typing-studio-website` repository.
+3. Upload the contents of this folder (not the outer folder) to the repository root.
+4. Keep `index.html` in the repository root and preserve the `assets/` folder.
+5. Commit the changes to `main`.
+6. In GitHub, open **Settings → Pages** and confirm **Deploy from a branch → main → /(root)**.
 
-## موارد ضروری پیش از انتشار نهایی
-**privacy.html و terms.html هنوز پیش‌نویس‌اند.** همه متن‌های داخل کروشه `[ ... ]` باید تکمیل شوند. به‌ویژه:
-- نام قانونی مالک/ناشر و نشانی تماس رسمی
-- دقیقاً چه داده‌هایی برنامه جمع‌آوری، ذخیره، همگام‌سازی یا ارسال می‌کند
-- تأیید واقعی استفاده از SQLite، Supabase، احراز هویت، ذخیره‌سازی آواتار و هر سرویس ثالث
-- روش و زمان حذف حساب و داده‌ها و مدت نگهداری نسخه‌های پشتیبان
-- سن مخاطبان و بازارهای عرضه
-- شرایط مجوز، قیمت، بازپرداخت و قانون حاکم
+## Pages
+- `index.html` — homepage
+- `product.html` — product features and promotional visuals
+- `support.html` — support contact and problem-reporting guidance
+- `privacy.html` — source-grounded privacy policy for the supplied Typing Studio 3.2.2 project
+- `terms.html` — product terms for the supplied Typing Studio 3.2.2 project
 
-## اطلاعاتی که باید تهیه شود
-1. لوگوی نهایی برنامه (PNG یا SVG شفاف).
-2. 3 تا 5 اسکرین‌شات واقعی از نسخه نهایی برنامه، بدون اطلاعات شخصی.
-3. شماره نسخه دقیق و تاریخ انتشار.
-4. لینک Microsoft Store پس از تأیید و انتشار صفحه محصول.
-5. نسخه‌های Windows پشتیبانی‌شده.
-6. نام قانونی ناشر و کشور/نشانی تجاری موردنیاز برای اسناد حقوقی.
-7. شرح تأییدشده جریان داده و سرویس‌های ثالث از روی نسخه نهایی برنامه.
+## Visual assets
+The package includes the approved app icon, web icons, and optimized promotional images. Promotional artwork is illustrative: sample numbers, charts, names and mock interface details inside the artwork are not live account data or guaranteed product outcomes. The product page says so explicitly.
 
-## نکته
-این سایت فعلاً هیچ دکمه دانلود یا خرید ساختگی ندارد. پس از دریافت لینک رسمی Store می‌توان بخش Availability را به لینک واقعی تبدیل کرد. ایمیل پشتیبانی درج‌شده: typingstudio.support@gmail.com.
+## Important publication notes
+The privacy and terms pages were written against the supplied source project. They intentionally do not invent a registered legal entity, postal address, production Supabase region or governing-law jurisdiction. Confirm and add those details before commercial launch where required, and obtain legal review for the markets in which the app will be offered.
+
+The product page describes implemented source-level capabilities, distinguishes local practice from server-verified ranking, and does not claim that the app interface is translated into all typing/content languages. The Microsoft Store purchase/download link, release date and final Windows compatibility statement are intentionally omitted until confirmed.
+
+Support: typingstudio.support@gmail.com.
